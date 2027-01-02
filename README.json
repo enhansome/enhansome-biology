@@ -15,11 +15,11 @@
             "id": 23372071,
             "language": null,
             "license": null,
-            "last_commit": "2026-09-27T21:38:10Z",
-            "open_issues": 67,
+            "last_commit": "2026-12-13T16:47:02Z",
+            "open_issues": 82,
             "owner": "danielecook",
             "repo": "Awesome-Bioinformatics",
-            "stars": 4384,
+            "stars": 4412,
             "topics": [
               "awesome",
               "awesome-list",
@@ -40,11 +40,11 @@
             "id": 62237945,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-12-01T23:20:15Z",
-            "open_issues": 8,
+            "last_commit": "2027-01-01T06:25:30Z",
+            "open_issues": 9,
             "owner": "seandavi",
             "repo": "awesome-single-cell",
-            "stars": 3898,
+            "stars": 3908,
             "topics": [
               "analysis-pipeline",
               "atac-seq",
@@ -85,7 +85,7 @@
             "open_issues": 6,
             "owner": "gokceneraslan",
             "repo": "awesome-deepbio",
-            "stars": 1996,
+            "stars": 1995,
             "topics": []
           },
           "first_seen": "2026-08-28T17:23:06.394Z"
@@ -106,7 +106,7 @@
             "open_issues": 8,
             "owner": "eselkin",
             "repo": "awesome-computational-neuroscience",
-            "stars": 1016,
+            "stars": 1022,
             "topics": [
               "awesome",
               "awesome-list",
@@ -138,7 +138,7 @@
             "open_issues": 1,
             "owner": "mikelove",
             "repo": "awesome-multi-omics",
-            "stars": 954,
+            "stars": 957,
             "topics": []
           },
           "first_seen": "2026-08-28T17:23:06.394Z"
@@ -159,7 +159,7 @@
             "open_issues": 2,
             "owner": "nextflow-io",
             "repo": "awesome-nextflow",
-            "stars": 636,
+            "stars": 634,
             "topics": [
               "awesome-list",
               "nextflow"
@@ -179,11 +179,11 @@
             "id": 110871367,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-13T14:08:56Z",
-            "open_issues": 37,
+            "last_commit": "2027-01-01T21:02:12Z",
+            "open_issues": 32,
             "owner": "leipzig",
             "repo": "awesome-reproducible-research",
-            "stars": 418,
+            "stars": 419,
             "topics": [
               "awesome",
               "awesome-list",
@@ -208,11 +208,11 @@
             "id": 62807989,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-10-24T18:43:19Z",
+            "last_commit": "2027-01-01T02:14:23Z",
             "open_issues": 2,
             "owner": "seandavi",
             "repo": "awesome-cancer-variant-resources",
-            "stars": 344,
+            "stars": 346,
             "topics": [
               "awesome-list",
               "bioinformatics",
@@ -242,7 +242,7 @@
             "open_issues": 4,
             "owner": "websemantics",
             "repo": "awesome-synthetic-biology",
-            "stars": 226,
+            "stars": 227,
             "topics": []
           },
           "first_seen": "2026-08-28T17:23:06.394Z"
@@ -259,11 +259,11 @@
             "id": 472116111,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-09-01T08:44:58Z",
+            "last_commit": "2026-12-08T13:51:39Z",
             "open_issues": 2,
             "owner": "hallvaaw",
             "repo": "awesome-biological-image-analysis",
-            "stars": 201,
+            "stars": 202,
             "topics": [
               "awesome",
               "awesome-list",
@@ -336,7 +336,7 @@
             "open_issues": 8,
             "owner": "eselkin",
             "repo": "awesome-computational-neuroscience",
-            "stars": 1016,
+            "stars": 1022,
             "topics": [
               "awesome",
               "awesome-list",
@@ -370,11 +370,11 @@
             "id": 60209509,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-22T12:33:04Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-22T10:41:28Z",
+            "open_issues": 1,
             "owner": "hussius",
             "repo": "deeplearning-biology",
-            "stars": 2169,
+            "stars": 2168,
             "topics": []
           },
           "first_seen": "2026-08-28T17:23:06.394Z"
@@ -395,7 +395,7 @@
             "open_issues": 6,
             "owner": "gokceneraslan",
             "repo": "awesome-deepbio",
-            "stars": 1996,
+            "stars": 1995,
             "topics": []
           },
           "first_seen": "2026-08-28T17:23:06.394Z"
@@ -465,11 +465,11 @@
             "id": 23372071,
             "language": null,
             "license": null,
-            "last_commit": "2026-09-27T21:38:10Z",
-            "open_issues": 67,
+            "last_commit": "2026-12-13T16:47:02Z",
+            "open_issues": 82,
             "owner": "danielecook",
             "repo": "Awesome-Bioinformatics",
-            "stars": 4384,
+            "stars": 4412,
             "topics": [
               "awesome",
               "awesome-list",
@@ -518,10 +518,10 @@
             "language": "Objective-C",
             "license": "NOASSERTION",
             "last_commit": "2026-09-23T18:32:51Z",
-            "open_issues": 156,
+            "open_issues": 157,
             "owner": "ResearchKit",
             "repo": "ResearchKit",
-            "stars": 5760,
+            "stars": 5764,
             "topics": []
           },
           "first_seen": "2026-08-28T17:23:06.394Z"
@@ -538,11 +538,11 @@
             "id": 42372094,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-12-03T04:46:05Z",
-            "open_issues": 1377,
+            "last_commit": "2027-01-02T11:48:36Z",
+            "open_issues": 1399,
             "owner": "bioconda",
             "repo": "bioconda-recipes",
-            "stars": 1887,
+            "stars": 1895,
             "topics": [
               "bioinformatics",
               "conda",
@@ -578,7 +578,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T04:50:21.923Z",
+    "last_updated": "2027-01-02T12:06:42.246Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated (meta)list of resources for Biology.",
@@ -587,10 +587,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-05-17T02:13:53Z",
-      "open_issues": 7,
+      "open_issues": 10,
       "owner": "raivivek",
       "repo": "awesome-biology",
-      "stars": 463,
+      "stars": 466,
       "topics": [
         "awesome-list",
         "bioinformatics",
